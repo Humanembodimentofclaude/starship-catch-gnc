@@ -1,0 +1,3 @@
+controller,runs,caught,catch_rate_pct,aborted,safe_divert,crashed,tower_hits,pin_mean_m,pin_p50_m,pin_p95_m,pin_max_m,vz_mean_mps,tilt_mean_deg,tilt_p95_deg,min_clearance_m,peak_qdot_mw,peak_qdyn_kpa,ekf_bo_p95_m,ekf_ldr_p95_m,prop_mean_kg,prop_p95_kg
+NPCG_SCvx_LQR,20,4,20.000000,16,8,8,0,0.595582,0.618769,0.678541,0.680411,0.555366,0.765565,1.059946,3.881420,1.045223,11.000210,316.653483,0.044284,19097.030217,19904.957932
+OpenLoop_PID,20,0,0.000000,20,0,20,0,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,23155.074666,1.016059,12.362122,517.855384,0.000000,0.000000,0.000000
